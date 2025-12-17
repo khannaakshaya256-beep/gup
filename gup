@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>File Status Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4fff4;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            max-width: 900px;
+            border-collapse: collapse;
+            background-color: #e8f5e9; /* light green */
+            margin: auto;
+        }
+        th {
+            background-color: #c8e6c9;
+            color: #000;
+            padding: 12px;
+            text-align: center;
+            font-size: 18px;
+            border: 1px solid #9ccc9c;
+        }
+        td {
+            padding: 10px;
+            border: 1px solid #9ccc9c;
+            vertical-align: top;
+        }
+        td:first-child {
+            width: 35%;
+            font-weight: bold;
+            background-color: #dff0d8;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th colspan="2">Status of the file number: ECOI00658221R</th>
+    </tr>
+    <tr><td>Name</td><td>Madhav Shripad Gupchup</td></tr>
+    <tr><td>Joint Holder</td><td>Meghna Madhav Gupchup</td></tr>
+    <tr><td>Father Name</td><td>Shripad Shankar Gupchup</td></tr>
+    <tr><td>DOB</td><td>17-Apr-51</td></tr>
+    <tr><td>PAN</td><td>AAMPG0297R</td></tr>
+    <tr><td>Aadhaar</td><td>842614453737</td></tr>
+    <tr><td>Mobile</td><td>7488624017</td></tr>
+    <tr>
+        <td>Address</td>
+        <td>
+            S/O Shripad Shankar Gupchup, Opp Bhave Primary School, 1511-A Sadashiv Peth,
+            Bhanudev Co-op SOC, Flat No. 6, Pune, S.P. College, MH - 411030
+        </td>
+    </tr>
+    <tr><td>Profession</td><td>Retired from Govt. Job</td></tr>
+    <tr><td>File Number</td><td>ECOI00658221R</td></tr>
+    <tr><td>File Login Date</td><td>17-Dec-25</td></tr>
+    <tr><td>Bank Account</td><td>11099480105</td></tr>
+    <tr><td>IFSC</td><td>SBIN0000455</td></tr>
+    <tr><td>Equity</td><td>₹ 37,98,870/-</td></tr>
+    <tr><td>Mutual Fund</td><td>₹ 42,83,510/-</td></tr>
+    <tr><td>Total Fund Value</td><td>₹ 80,82,380/-</td></tr>
+    <tr><td>Commission due to broker as on date</td><td>₹ 32,32,952/-</td></tr>
+    <tr><td>Broker Code</td><td>Active</td></tr>
+    <tr><td>Personal Code</td><td>Not Active</td></tr>
+    <tr>
+        <td>Complain</td>
+        <td>Investment by mis-selling of the insurance products</td>
+    </tr>
+    <tr><td>Current Status</td><td>Broker Code is active.</td></tr>
+    <tr>
+        <td>Next Step for Fund Transfer</td>
+        <td>Remove Broker Code and get the personal code for the fund transfer.</td>
+    </tr>
+    <tr>
+        <td>Estimated time to close the file</td>
+        <td>5 working days after agent code removal</td>
+    </tr>
+</table>
+
+</body>
+</html>
